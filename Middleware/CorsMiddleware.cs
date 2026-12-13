@@ -77,7 +77,7 @@ namespace ws4kp.Middleware
                 case "localhost":
                 case "192.168.2.98":
                 case "24.187.197.234":
-                case "battaglia.ddns.net":
+                case "battaglia.cnc-llc.co":
                     okToProcessRequest = true;
                     break;
             }

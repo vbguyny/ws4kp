@@ -4,7 +4,7 @@
 
 Welcome to the WeatherStar 4000+ project page!
 
-This project was originally created by Mike Battaglia in the Fall of 2016 because of the desire to create his own weather site which displayed the information in a way that was done by the Weather Channel in the mid to late 90's.  Eventually he watched enough videos and YouTube and read enough articles on how to get and parse data directly from the National Weather Service (NWS) which allowed him to create his own version of the WeatherStar 4000.  After three interations, he now considers the site feature complete and you can view the live version here: https://battaglia.ddns.net/twc
+This project was originally created by Mike Battaglia in the Fall of 2016 because of the desire to create his own weather site which displayed the information in a way that was done by the Weather Channel in the mid to late 90's.  Eventually he watched enough videos and YouTube and read enough articles on how to get and parse data directly from the National Weather Service (NWS) which allowed him to create his own version of the WeatherStar 4000.  After three interations, he now considers the site feature complete and you can view the live version here: https://battaglia.cnc-llc.co/twc
 
 ## Segments
 
@@ -45,7 +45,7 @@ If you plan on exposing this site publicly, you will need to update the code in 
             case "localhost":
             case "192.168.2.98":
             case "24.187.197.234":
-            case "battaglia.ddns.net":
+            case "battaglia.cnc-llc.co":
 		    case "[Your domain here]":
 			    OkToProcessRequest = true;
 			    break;
